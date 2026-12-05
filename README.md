@@ -1,14 +1,15 @@
+
 <!-- ============ ANIMATED HEADER ============ -->
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:141E30,50:243B55,100:00C9FF&height=220&section=header&text=SHIVAM%20SHRIVASTAVA&fontSize=43&fontColor=ffffff&animation=fadeIn&fontAlignY=38"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:141E30,50:243B55,100:00C9FF&height=220&section=header&text=SHIVAM%20SHRIVASTAVA&fontSize=43&fontColor=ffffff&animation=fadeIn&fontAlignY=38" alt="Animated Header"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2500&pause=1000&color=00C9FF&center=true&vCenter=true&width=750&lines=Software+Developer+%26+Data+Analytics+Enthusiast;Web+Development+%7C+Python+%7C+SQL;Building+Projects+%26+Learning+Every+Day;Turning+Ideas+Into+Digital+Solutions" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2500&pause=1000&color=00C9FF&center=true&vCenter=true&width=750&lines=Software+Developer+%26+Data+Analytics+Enthusiast;Web+Development+%7C+Python+%7C+SQL;Building+Projects+%26+Learning+Every+Day;Turning+Ideas+Into+Digital+Solutions" alt="Typing Animation"/>
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=shivamshrivastava577-crypto&style=for-the-badge&color=00C9FF&label=PROFILE+VIEWS"/>
+<img src="https://komarev.com/ghpvc/?username=shivamshrivastava577-crypto&style=for-the-badge&color=00C9FF&label=PROFILE+VIEWS" alt="Profile Views"/>
 
 </div>
 
@@ -38,7 +39,7 @@
 <h2 align="center">👨‍💻 ABOUT ME</h2>
 
 <p align="center">
-I'm <b>Shivam Shrivastava</b>, an Electronics and Communication Engineering student passionate about software development, programming and technology.
+I'm <b>Shivam Shrivastava</b>, an Electronics and Communication Engineering student with an interest in Software Development and Data Analytics.
 </p>
 
 <p align="center">
@@ -68,20 +69,20 @@ I enjoy learning new technologies, developing web applications, exploring databa
 <h3 align="center">💻 Programming & Web Development</h3>
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=html,css,js,python,bootstrap&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=html,css,js,python,bootstrap&theme=dark" alt="Programming Skills"/>
 </p>
 
 <h3 align="center">🗄️ Database & Analytics</h3>
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=mysql&theme=dark"/>
-<img src="https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white"/>
+<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL"/>
+<img src="https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Excel"/>
 </p>
 
 <h3 align="center">⚙️ Development Tools</h3>
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" alt="Development Tools"/>
 </p>
 
 ---
@@ -113,18 +114,16 @@ A web-based application developed to simplify visitor registration, digital pass
 - Dashboard interface.
 - Edit and delete visitor records.
 
-<p>
-<a href="https://github.com/shivamshrivastava577-crypto/Visitor-Pass-Management-System">
-<img src="https://img.shields.io/badge/VIEW_PROJECT-00C9FF?style=for-the-badge&logo=github&logoColor=white"/>
+<p align="center">
+<a href="https://github.com/shivamshrivastava577-crypto?tab=repositories">
+<img src="https://img.shields.io/badge/VIEW_MY_REPOSITORIES-00C9FF?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 </p>
 
----
-
-<h3>02. 🔧 Git & GitHub Learning Repository</h3>
+<h3>02. 🔧 Git & GitHub Practice</h3>
 
 <p>
-A practical learning repository focused on understanding version control and GitHub collaboration.
+Practical learning of version control and GitHub collaboration.
 </p>
 
 **Topics Covered**
@@ -135,9 +134,9 @@ A practical learning repository focused on understanding version control and Git
 - Branching and merging.
 - Pull requests.
 
-<p>
-<a href="https://github.com/shivamshrivastava577-crypto/Learning-Git">
-<img src="https://img.shields.io/badge/VIEW_REPOSITORY-7B2FF7?style=for-the-badge&logo=github&logoColor=white"/>
+<p align="center">
+<a href="https://github.com/shivamshrivastava577-crypto?tab=repositories">
+<img src="https://img.shields.io/badge/EXPLORE_REPOSITORIES-7B2FF7?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 </p>
 
@@ -168,25 +167,31 @@ A practical learning repository focused on understanding version control and Git
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=shivamshrivastava577-crypto&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"/>
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shivamshrivastava577-crypto&layout=compact&theme=tokyonight&hide_border=true"/>
+<img src="https://streak-stats.demolab.com?user=shivamshrivastava577-crypto&theme=tokyonight&hide_border=true" width="75%" alt="GitHub Streak"/>
 
 <br/><br/>
 
-<img width="65%" src="https://streak-stats.demolab.com?user=shivamshrivastava577-crypto&theme=tokyonight&hide_border=true"/>
+<a href="https://github.com/shivamshrivastava577-crypto">
+<img src="https://img.shields.io/badge/VIEW_ALL_GITHUB_ACTIVITY-161B22?style=for-the-badge&logo=github&logoColor=00C9FF" alt="View GitHub Activity"/>
+</a>
 
 </div>
 
 ---
 
-<!-- ============ CONTRIBUTION GRAPH ============ -->
+<!-- ============ CONTRIBUTION ACTIVITY ============ -->
 
 <h2 align="center">🌌 CONTRIBUTION ACTIVITY</h2>
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=shivamshrivastava577-crypto&bg_color=0d1117&color=00c9ff&line=7b2ff7&point=ffffff&area=true&hide_border=true"/>
+<p>
+Explore my real-time contribution history directly on GitHub.
+</p>
+
+<a href="https://github.com/shivamshrivastava577-crypto?tab=overview">
+<img src="https://img.shields.io/badge/EXPLORE_CONTRIBUTIONS-00C9FF?style=for-the-badge&logo=github&logoColor=white" alt="Explore Contributions"/>
+</a>
 
 </div>
 
@@ -212,29 +217,31 @@ A practical learning repository focused on understanding version control and Git
 <h2 align="center">🤝 LET'S CONNECT</h2>
 
 <p align="center">
+
 <a href="https://github.com/shivamshrivastava577-crypto">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
 </a>
 
 <a href="https://www.linkedin.com/in/shivam-shrivastava-413241330/">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
 
 <a href="mailto:shivamshrivastava577@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
 </a>
+
 </p>
 
 ---
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3000&pause=1200&color=00C9FF&center=true&vCenter=true&width=650&lines=Think+%7C+Code+%7C+Create;Learn+Something+New+Every+Day;Building+My+Future+One+Project+At+A+Time"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3000&pause=1200&color=00C9FF&center=true&vCenter=true&width=650&lines=Think+%7C+Code+%7C+Create;Learn+Something+New+Every+Day;Building+My+Future+One+Project+At+A+Time" alt="Closing Animation"/>
 
 ### ⭐ THANKS FOR VISITING MY PROFILE!
 
 <p>Keep Learning • Keep Building • Keep Growing 🚀</p>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:141E30,50:243B55,100:00C9FF&height=120&section=footer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:141E30,50:243B55,100:00C9FF&height=120&section=footer" alt="Animated Footer"/>
 
 </div>
